@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 194" width="160" height="194" role="img" aria-label="十五的月亮与纸飞机">
+<defs>
+<linearGradient id="night" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#14233f"/><stop offset="1" stop-color="#5476a0"/></linearGradient>
+<path id="star" d="M0 -7Q1 -1 6 0Q1 1 0 7Q-1 1 -6 0Q-1 -1 0 -7" fill="#fff5cf"/>
+<pattern id="holes" patternUnits="userSpaceOnUse" width="14" height="14"><circle cx="7" cy="7" r="3.8"/></pattern>
+<mask id="stamp"><rect fill="white" x="7" y="7" width="140" height="168"/><path d="M0 0H154V182H0Z M14 14V168H140V14Z" fill="url(#holes)" fill-rule="evenodd"/></mask>
+</defs>
+<g transform="translate(7 2) rotate(5 77 91)" mask="url(#stamp)">
+<path fill="#fff4df" d="M6 6H148V176H6Z"/>
+<path fill="url(#night)" d="M16 16H138V149H16Z"/>
+<circle fill="#fff1c7" cx="84" cy="75" r="42"/>
+<g fill="#f6ce9f" opacity=".65"><circle cx="62" cy="57" r="7"/><circle cx="73" cy="46" r="3"/><circle cx="106" cy="94" r="8"/></g>
+<use href="#star" x="36" y="52"/><use href="#star" x="121" y="34"/><use href="#star" x="30" y="96"/>
+<path d="M16 103Q24 98 39 102Q59 83 75 105Q99 102 102 115Q119 93 138 97V149H16Z" fill="#92abc7"/>
+<path d="M16 125Q34 109 51 120Q71 110 89 130Q108 112 121 114L138 107V149H16Z" fill="#36527c"/>
+<path d="M16 146Q45 151 70 130C89 112 57 101 52 118S94 130 108 77" fill="none" stroke="#fff5de" stroke-width="1.7" stroke-dasharray="4 4"/>
+<g stroke="#243a56" stroke-width="1.6" stroke-linejoin="round"><path d="M56 72L119 46L100 96L87 79Z" fill="#ff765b"/><path d="M85 79L113 52L91 82L81 91Z" fill="#fffae5"/></g>
+<text x="77" y="165" font-family="Arial,sans-serif" font-weight="bold" font-size="11" letter-spacing="2.4" text-anchor="middle" fill="#203751">SIWU · 15</text>
+</g></svg>
