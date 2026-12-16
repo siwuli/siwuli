@@ -9,12 +9,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,kotlin,js,vue,fastapi&amp;theme=dark">
-    <img width="300" src="https://skillicons.dev/icons?i=python,java,kotlin,js,vue,fastapi&amp;theme=light" alt="Python · Java · Kotlin · JavaScript · Vue · FastAPI">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjava%2Ckotlin%2Cjs%2Cvue%2Cfastapi&amp;theme=dark">
+    <img width="300" src="https://skillicons.dev/icons?i=python%2Cjava%2Ckotlin%2Cjs%2Cvue%2Cfastapi&amp;theme=light" alt="Python · Java · Kotlin · JavaScript · Vue · FastAPI">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,redis,docker,linux,nginx,git&amp;theme=dark">
-    <img width="300" src="https://skillicons.dev/icons?i=mysql,redis,docker,linux,nginx,git&amp;theme=light" alt="MySQL · Redis · Docker · Linux · Nginx · Git">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Credis%2Cdocker%2Clinux%2Cnginx%2Cgit&amp;theme=dark">
+    <img width="300" src="https://skillicons.dev/icons?i=mysql%2Credis%2Cdocker%2Clinux%2Cnginx%2Cgit&amp;theme=light" alt="MySQL · Redis · Docker · Linux · Nginx · Git">
   </picture>
 </p>
 
